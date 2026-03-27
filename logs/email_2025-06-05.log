@@ -1,0 +1,91 @@
+[2025-06-05 12:58:36]
+To: test@localhost
+Subject: LawConnect Test Email
+Message: This is a test email from the improved system.
+Headers: From: appointments@localhost
+Reply-To: appointments@localhost
+Content-Type: text/plain; charset=UTF-8
+
+
+Failed to send email to test@localhost. Error: 
+
+[2025-06-05 12:59:12]
+To: test@localhost
+Subject: LawConnect Test Email
+Message: This is a test email from the improved system.
+Headers: From: appointments@localhost
+Reply-To: appointments@localhost
+Content-Type: text/plain; charset=UTF-8
+
+
+Failed to send email to test@localhost. Error: 
+
+[2025-06-05 13:03:51]
+To: test@localhost
+Subject: Test Email
+Message: This is a test email from LawConnect.
+Headers: From: appointments@localhost
+Reply-To: appointments@localhost
+Content-Type: text/plain; charset=UTF-8
+
+
+Failed to send email to test@localhost. Error: 
+
+[2025-06-05 13:05:19]
+To: mussangidoking@gmail.com
+Subject: New Appointment Booking
+Message: You have a new appointment with Mussa Ngido on Thursday, June 5, 2025 at 2:30 PM.
+
+Purpose: criminal
+
+Client Email: mussangidoking@gmail.com
+Client Phone: 0679985144
+Headers: From: appointments@localhost
+Reply-To: appointments@localhost
+Content-Type: text/plain; charset=UTF-8
+
+
+Failed to send email to mussangidoking@gmail.com. Error: 
+
+[2025-06-05 13:13:09]
+To: mussangidoking@gmail.com
+Subject: Appointment Cancellation
+Message: Your appointment with Mussa Ngido on July 24, 2025 at 11:30 AM has been cancelled.
+
+Reason: Client-initiated cancellation
+Headers: From: appointments@localhost
+Reply-To: appointments@localhost
+Content-Type: text/plain; charset=UTF-8
+
+
+Failed to send email to mussangidoking@gmail.com. Error: 
+
+[2025-06-05 13:13:43]
+To: mussangidoking@gmail.com
+Subject: New Appointment Booking
+Message: You have a new appointment with Mussa Ngido on Thursday, June 5, 2025 at 1:00 PM.
+
+Purpose: criminal
+
+Client Email: mussanurdinngido@gmail.com
+Client Phone: 0679985144
+Headers: From: appointments@localhost
+Reply-To: appointments@localhost
+Content-Type: text/plain; charset=UTF-8
+
+
+Failed to send email to mussangidoking@gmail.com. Error: 
+
+[2025-06-05 13:44:51]
+To: mussangidoking@gmail.com
+Subject: Appointment Cancellation
+Message: Your appointment with Mussa Ngido on June 5, 2025 at 1:00 PM has been cancelled.
+
+Reason: Client-initiated cancellation
+Headers: From: appointments@localhost
+Reply-To: appointments@localhost
+Content-Type: text/plain; charset=UTF-8
+
+
+Failed to send email to mussangidoking@gmail.com. Error: 
+
